@@ -1,0 +1,284 @@
+[
+  {
+    "id": 0,
+    "title": "Foto #0",
+    "src": "https://picsum.photos/id/0/600/660",
+    "w": 600,
+    "h": 660,
+    "alt": "Rastgele görsel 0",
+    "tags": [
+      "animals",
+      "wildlife"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Foto #1",
+    "src": "https://picsum.photos/id/1/600/540",
+    "w": 600,
+    "h": 540,
+    "alt": "Rastgele görsel 1",
+    "tags": [
+      "night",
+      "stars"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Foto #10",
+    "src": "https://picsum.photos/id/10/600/420",
+    "w": 600,
+    "h": 420,
+    "alt": "Rastgele görsel 10",
+    "tags": [
+      "night",
+      "stars"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Foto #11",
+    "src": "https://picsum.photos/id/11/600/420",
+    "w": 600,
+    "h": 420,
+    "alt": "Rastgele görsel 11",
+    "tags": [
+      "city",
+      "architecture"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Foto #12",
+    "src": "https://picsum.photos/id/12/600/600",
+    "w": 600,
+    "h": 600,
+    "alt": "Rastgele görsel 12",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Foto #14",
+    "src": "https://picsum.photos/id/14/600/360",
+    "w": 600,
+    "h": 360,
+    "alt": "Rastgele görsel 14",
+    "tags": [
+      "tech",
+      "abstract"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Foto #15",
+    "src": "https://picsum.photos/id/15/600/480",
+    "w": 600,
+    "h": 480,
+    "alt": "Rastgele görsel 15",
+    "tags": [
+      "animals",
+      "wildlife"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Foto #16",
+    "src": "https://picsum.photos/id/16/600/480",
+    "w": 600,
+    "h": 480,
+    "alt": "Rastgele görsel 16",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Foto #17",
+    "src": "https://picsum.photos/id/17/600/660",
+    "w": 600,
+    "h": 660,
+    "alt": "Rastgele görsel 17",
+    "tags": [
+      "travel",
+      "mountain"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Foto #18",
+    "src": "https://picsum.photos/id/18/600/540",
+    "w": 600,
+    "h": 540,
+    "alt": "Rastgele görsel 18",
+    "tags": [
+      "tech",
+      "abstract"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Foto #19",
+    "src": "https://picsum.photos/id/19/600/360",
+    "w": 600,
+    "h": 360,
+    "alt": "Rastgele görsel 19",
+    "tags": [
+      "night",
+      "stars"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Foto #21",
+    "src": "https://picsum.photos/id/21/600/540",
+    "w": 600,
+    "h": 540,
+    "alt": "Rastgele görsel 21",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Foto #22",
+    "src": "https://picsum.photos/id/22/600/360",
+    "w": 600,
+    "h": 360,
+    "alt": "Rastgele görsel 22",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Foto #23",
+    "src": "https://picsum.photos/id/23/600/600",
+    "w": 600,
+    "h": 600,
+    "alt": "Rastgele görsel 23",
+    "tags": [
+      "people",
+      "portrait"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Foto #24",
+    "src": "https://picsum.photos/id/24/600/420",
+    "w": 600,
+    "h": 420,
+    "alt": "Rastgele görsel 24",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Foto #25",
+    "src": "https://picsum.photos/id/25/600/660",
+    "w": 600,
+    "h": 660,
+    "alt": "Rastgele görsel 25",
+    "tags": [
+      "night",
+      "stars"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Foto #29",
+    "src": "https://picsum.photos/id/29/600/480",
+    "w": 600,
+    "h": 480,
+    "alt": "Rastgele görsel 29",
+    "tags": [
+      "tech",
+      "abstract"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Foto #30",
+    "src": "https://picsum.photos/id/30/600/540",
+    "w": 600,
+    "h": 540,
+    "alt": "Rastgele görsel 30",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Foto #31",
+    "src": "https://picsum.photos/id/31/600/720",
+    "w": 600,
+    "h": 720,
+    "alt": "Rastgele görsel 31",
+    "tags": [
+      "animals",
+      "wildlife"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Foto #32",
+    "src": "https://picsum.photos/id/32/600/540",
+    "w": 600,
+    "h": 540,
+    "alt": "Rastgele görsel 32",
+    "tags": [
+      "nature",
+      "forest",
+      "green"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Foto #33",
+    "src": "https://picsum.photos/id/33/600/600",
+    "w": 600,
+    "h": 600,
+    "alt": "Rastgele görsel 33",
+    "tags": [
+      "people",
+      "portrait"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Foto #34",
+    "src": "https://picsum.photos/id/34/600/420",
+    "w": 600,
+    "h": 420,
+    "alt": "Rastgele görsel 34",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Foto #35",
+    "src": "https://picsum.photos/id/35/600/420",
+    "w": 600,
+    "h": 420,
+    "alt": "Rastgele görsel 35",
+    "tags": [
+      "minimal",
+      "shapes"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Foto #36",
+    "src": "https://picsum.photos/id/36/600/480",
+    "w": 600,
+    "h": 480,
+    "alt": "Rastgele görsel 36",
+    "tags": [
+      "animals",
+      "wildlife"
+    ]
+  }
+]

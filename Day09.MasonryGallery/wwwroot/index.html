@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Masonry Galeri (Lazy‑Load)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container headbar">
+      <a class="logo" href="#">Frontend30</a>
+      <form id="searchForm" class="search" role="search" aria-label="Galeride ara">
+        <input id="q" type="search" placeholder="Ara (örn: nature, city...)" aria-label="Ara" />
+        <button class="btn" type="submit">Ara</button>
+        <button id="clear" class="btn ghost" type="button" title="Temizle">Temizle</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="tags" aria-label="Etiket filtreleri">
+      <!-- tag chips -->
+    </section>
+
+    <section id="gallery" class="masonry" aria-live="polite">
+      <!-- cards go here -->
+    </section>
+    <div id="empty" class="empty" hidden>Aramanıza uygun görsel bulunamadı.</div>
+  </main>
+
+  <footer class="container footer">
+    <small>© 2025 Frontend30 • Day‑09</small>
+  </footer>
+
+  <template id="cardTmpl">
+    <figure class="card">
+      <div class="thumb skeleton">
+        <img data-src="" alt="" loading="lazy" decoding="async" />
+      </div>
+      <figcaption class="meta">
+        <span class="title"></span>
+        <span class="tags"></span>
+      </figcaption>
+    </figure>
+  </template>
+
+  <script src="/app.js"></script>
+</body>
+</html>
